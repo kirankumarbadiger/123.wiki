@@ -1,0 +1,17 @@
+# THE SOURCES SEARCHED FOR COLLECTING THE INFORMATION
+1.Internet
+
+2.YouTube videos
+
+3.Online sites
+
+# THE EXISTING SOLUTION FOR THE PROBLEMS
+
+1.OPTICAL COLOR SORTER MACHINES :
+
+    Optical color sorting machines are in widespread use in the food processing industry worldwide, with the highest adoption in processing harvested foods such as rice, grain, spices, coffee beans, pulses, fruits, vegetables and nuts where it achieves non-destructive, 100 percent inspection in-line at full production volumes. 
+[Optical sorting machine](https://www.chinascisort.com/optical-sorting_c7?gclid=EAIaIQobChMIqsiS4vOo4AIVVI-PCh266AhXEAAYAyAAEgJl_PD_BwE)
+
+2.HELIUS™ TOBACCO SORTING MACHINE BY TOMRA
+
+The Helius™ Tobacco sorting machine provides a solution for sorting higher capacities of tobacco. It can handle up to eight tons per hour, depending on product and equipment configuration. The ‘black box sorter’ concept comprises of a total integrated solution that can easily fit into an existing line.
