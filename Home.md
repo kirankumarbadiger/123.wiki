@@ -23,12 +23,13 @@ TOMRA Sorting Solutions offers the widest range of sensor-based food sorting mac
 
 TOMRA'S FOOD SORTING EQUIPMENT: SMART INVESTMENTS
 
-1.Maximize yield and recovery, while reducing waste
+1.Maximize yield and recovery, while reducing waste.
 
-2.Minimize energy and chemical usage
+2.Minimize energy and chemical usage.
 
-3.Increase productivity and throughput with high capacity sorting
+3.Increase productivity and throughput with high capacity sorting.
 
-4.Provide consistent high quality food assurance
+4.Provide consistent high quality food assurance.
 
-5.Provide consumer food safety assurance[Tomra food sorting machine](https://www.tomra.com/en/sorting/food/sorting-equipment)
+5.Provide consumer food safety assurance.
+[Tomra food sorting machine](https://www.tomra.com/en/sorting/food/sorting-equipment)
