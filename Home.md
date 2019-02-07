@@ -23,7 +23,7 @@ The Helius™ Tobacco sorting machine provides a solution for sorting higher cap
 ![Helius tobacco machine](https://www.tomra.com/-/media/images/sorting-solutions/specialty-products/tobacco/sorting-equipment/helius/helius-tob.ashx?&h=366&hash=926973A2092E28F20D90527A7B06FA0F0ECDA699)
  [video 1](https://youtu.be/0Xvl-EwWjhc)    [video 2](https://youtu.be/e2vycROskuU)
 
-3.TOMRA'S FOOD SORTING EQUIPMENT
+3.TOMRA'S FOOD SORTING MACHINE
 
 TOMRA Sorting Solutions offers the widest range of sensor-based food sorting machines available in the food industry today.[Tomra food sorting machine](https://www.tomra.com/en/sorting/food/sorting-equipment)
 
@@ -42,7 +42,7 @@ TOMRA'S FOOD SORTING EQUIPMENT: SMART INVESTMENTS
 
 ![food sorting machine](https://brand8pr.com/wp-content/uploads/2013/07/Blog-International-PR-campaign-for-TOMRA-Sorting-Food-1500x750.jpg)[French fries sorting](https://youtu.be/Xf7jaxwnyso)
 
-4. BLIZZARD SORTING MACHINE BY TOMRA
+4. BLIZZARD SORTING MACHINE BY TOMRA (vegetable and fruit)
 
 The Blizzard free fall pulsed LED camera sorting machine is the most ideal and cost-effective optical food sorting machine for the IQF (frozen) vegetable and fruit processing industry.
 [Blizzard sorting machine](https://www.tomra.com/en/sorting/food/sorting-equipment/blizzard)![Blizzard sorting maechine](https://www.tomra.com/-/media/images/sorting-solutions/food/sorting-equipment/blizzard/blizzard.ashx?&h=366&hash=5DDE7129B784A4CF2FD7317D200C605730674ED8) [video1](https://youtu.be/2AIPDtMjyIo)  [Raspberry crumble sorting](https://youtu.be/yIn3kdqgSRo)
