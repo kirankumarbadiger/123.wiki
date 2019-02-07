@@ -32,4 +32,5 @@ TOMRA'S FOOD SORTING EQUIPMENT: SMART INVESTMENTS
 4.Provide consistent high quality food assurance.
 
 5.Provide consumer food safety assurance.
+
 [Tomra food sorting machine](https://www.tomra.com/en/sorting/food/sorting-equipment)
